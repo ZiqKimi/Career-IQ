@@ -1,0 +1,452 @@
+[
+ {
+   "title": "Junior Data Analyst",
+   "company": "Delima Payments",
+   "source": "LinkedIn",
+   "location": "Kuala Lumpur, MY",
+   "salary": "",
+   "description": "Delima Payments is hiring a Junior Data Analyst to join our team in Kuala Lumpur. Responsibilities: Automate recurring reports to reduce manual work; Build and maintain dashboards that track business KPIs; Present findings and recommendations to management; Work with product and marketing teams to define metrics. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 0-1 years (fresh graduates welcome) of relevant experience. Strong hands-on skills in Looker Studio, SQL, Pandas. Experience with Google Analytics, Excel is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Looker Studio, SQL, Pandas, Google Analytics, Excel"
+ },
+ {
+   "title": "IT Support Analyst",
+   "company": "OceanGrid Networks",
+   "source": "JobStreet",
+   "location": "Shah Alam, Selangor, MY",
+   "salary": "",
+   "description": "OceanGrid Networks is hiring a IT Support Analyst to join our team in Shah Alam. Responsibilities: Maintain IT asset inventory and documentation; Log and track incidents using the ticketing system; Monitor network connectivity and escalate outages; Provide first and second level support to end users. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Antivirus Management, Networking, Printer Support. Experience with Windows Server, VPN, Troubleshooting is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Antivirus Management, Networking, Printer Support, Windows Server, VPN, Troubleshooting"
+ },
+ {
+   "title": "Data Analyst - Finance",
+   "company": "Bintang Manufacturing",
+   "source": "JobStreet",
+   "location": "Kuala Lumpur, MY",
+   "salary": "MYR 3,000 - 4,200",
+   "description": "Bintang Manufacturing is hiring a Data Analyst - Finance to join our team in Kuala Lumpur. Responsibilities: Clean, transform and validate data from multiple sources; Build and maintain dashboards that track business KPIs; Write SQL queries to extract insights for stakeholders; Work with product and marketing teams to define metrics. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in SQL, Google Analytics, Data Visualization. Experience with Excel, Snowflake, A/B Testing, Tableau is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "SQL, Google Analytics, Data Visualization, Excel, Snowflake, A/B Testing, Tableau"
+ },
+ {
+   "title": "Junior Data Analyst",
+   "company": "Tropika Systems",
+   "source": "JobStreet",
+   "location": "Ipoh, Perak, MY",
+   "salary": "MYR 3,000 - 4,200",
+   "description": "Tropika Systems is hiring a Junior Data Analyst to join our team in Ipoh. Responsibilities: Clean, transform and validate data from multiple sources; Automate recurring reports to reduce manual work; Present findings and recommendations to management; Build and maintain dashboards that track business KPIs. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 0-1 years (fresh graduates welcome) of relevant experience. Strong hands-on skills in Google Analytics, Power BI, Python. Experience with Excel, SQL, Snowflake, A/B Testing is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Google Analytics, Power BI, Python, Excel, SQL, Snowflake, A/B Testing"
+ },
+ {
+   "title": "Junior Data Analyst",
+   "company": "Mutiara Insurance Tech",
+   "source": "JobStreet",
+   "location": "Cyberjaya, Selangor, MY",
+   "salary": "MYR 3,000 - 4,200",
+   "description": "Mutiara Insurance Tech is hiring a Junior Data Analyst to join our team in Cyberjaya. Responsibilities: Write SQL queries to extract insights for stakeholders; Automate recurring reports to reduce manual work; Present findings and recommendations to management; Build and maintain dashboards that track business KPIs. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 0-1 years (fresh graduates welcome) of relevant experience. Strong hands-on skills in Pandas, ETL, SQL. Experience with Excel, Power BI is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Pandas, ETL, SQL, Excel, Power BI"
+ },
+ {
+   "title": "Data Analyst - Finance",
+   "company": "Petronova Solutions",
+   "source": "JobStreet",
+   "location": "Shah Alam, Selangor, MY",
+   "salary": "MYR 4,500 - 6,500",
+   "description": "Petronova Solutions is hiring a Data Analyst - Finance to join our team in Shah Alam. Responsibilities: Work with product and marketing teams to define metrics; Write SQL queries to extract insights for stakeholders; Clean, transform and validate data from multiple sources; Present findings and recommendations to management. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Python, Pandas, Power BI. Experience with Excel, SQL, Google Analytics, Google Sheets is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Python, Pandas, Power BI, Excel, SQL, Google Analytics, Google Sheets"
+ },
+ {
+   "title": "Junior Software Engineer",
+   "company": "Gading Media",
+   "source": "LinkedIn",
+   "location": "Petaling Jaya, Selangor, MY",
+   "salary": "MYR 4,000 - 5,500",
+   "description": "Gading Media is hiring a Junior Software Engineer to join our team in Petaling Jaya. Responsibilities: Participate in code reviews and agile sprint ceremonies; Develop RESTful APIs and integrate third-party services; Troubleshoot and fix production issues; Write clean, tested and documented code. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 0-1 years (fresh graduates welcome) of relevant experience. Strong hands-on skills in SQL, Spring Boot, Git. Experience with FastAPI, AWS is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "SQL, Spring Boot, Git, FastAPI, AWS"
+ },
+ {
+   "title": "IT Support Officer",
+   "company": "Straits Commerce",
+   "source": "JobStreet",
+   "location": "Johor Bahru, Johor, MY",
+   "salary": "MYR 3,500 - 4,500",
+   "description": "Straits Commerce is hiring a IT Support Officer to join our team in Johor Bahru. Responsibilities: Maintain IT asset inventory and documentation; Monitor network connectivity and escalate outages; Manage user accounts, access and email on the company platform; Install, configure and maintain desktops, laptops and peripherals. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Troubleshooting, Remote Support, Ticketing Systems. Experience with Microsoft 365 is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Troubleshooting, Remote Support, Ticketing Systems, Microsoft 365"
+ },
+ {
+   "title": "IT Support Specialist",
+   "company": "OceanGrid Networks",
+   "source": "LinkedIn",
+   "location": "George Town, Penang, MY",
+   "salary": "MYR 2,500 - 3,200",
+   "description": "OceanGrid Networks is hiring a IT Support Specialist to join our team in George Town. Responsibilities: Maintain IT asset inventory and documentation; Log and track incidents using the ticketing system; Provide first and second level support to end users; Manage user accounts, access and email on the company platform. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Linux, Printer Support, Hardware Maintenance. Experience with Troubleshooting, Ticketing Systems is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Linux, Printer Support, Hardware Maintenance, Troubleshooting, Ticketing Systems"
+ },
+ {
+   "title": "Data Analyst - Marketing",
+   "company": "Sunway Peak Tech",
+   "source": "LinkedIn",
+   "location": "Bayan Lepas, Penang, MY",
+   "salary": "MYR 4,500 - 6,500",
+   "description": "Sunway Peak Tech is hiring a Data Analyst - Marketing to join our team in Bayan Lepas. Responsibilities: Build and maintain dashboards that track business KPIs; Automate recurring reports to reduce manual work; Clean, transform and validate data from multiple sources; Write SQL queries to extract insights for stakeholders. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Excel, Snowflake, ETL. Experience with SQL, Google Sheets, R is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Excel, Snowflake, ETL, SQL, Google Sheets, R"
+ },
+ {
+   "title": "Business Data Analyst",
+   "company": "Vertex Outsourcing",
+   "source": "JobStreet",
+   "location": "Kuala Lumpur, MY",
+   "salary": "MYR 3,500 - 5,000",
+   "description": "Vertex Outsourcing is hiring a Business Data Analyst to join our team in Kuala Lumpur. Responsibilities: Build and maintain dashboards that track business KPIs; Work with product and marketing teams to define metrics; Automate recurring reports to reduce manual work; Clean, transform and validate data from multiple sources. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in SQL, Statistics, Excel. Experience with Snowflake, Power BI is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "SQL, Statistics, Excel, Snowflake, Power BI"
+ },
+ {
+   "title": "Business Data Analyst",
+   "company": "Kopitiam Labs",
+   "source": "JobStreet",
+   "location": "Cyberjaya, Selangor, MY",
+   "salary": "MYR 4,500 - 6,500",
+   "description": "Kopitiam Labs is hiring a Business Data Analyst to join our team in Cyberjaya. Responsibilities: Work with product and marketing teams to define metrics; Present findings and recommendations to management; Build and maintain dashboards that track business KPIs; Clean, transform and validate data from multiple sources. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Excel, Tableau, Data Visualization. Experience with ETL, SQL is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Excel, Tableau, Data Visualization, ETL, SQL"
+ },
+ {
+   "title": "IT Support Specialist",
+   "company": "Bayan Logistics",
+   "source": "LinkedIn",
+   "location": "Cyberjaya, Selangor, MY",
+   "salary": "MYR 3,500 - 4,500",
+   "description": "Bayan Logistics is hiring a IT Support Specialist to join our team in Cyberjaya. Responsibilities: Provide first and second level support to end users; Manage user accounts, access and email on the company platform; Log and track incidents using the ticketing system; Maintain IT asset inventory and documentation. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Troubleshooting, Hardware Maintenance, Networking. Experience with Windows Server, Remote Support is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Troubleshooting, Hardware Maintenance, Networking, Windows Server, Remote Support"
+ },
+ {
+   "title": "Data Analyst - Operations",
+   "company": "MyraLogic",
+   "source": "LinkedIn",
+   "location": "Shah Alam, Selangor, MY",
+   "salary": "MYR 4,500 - 6,500",
+   "description": "MyraLogic is hiring a Data Analyst - Operations to join our team in Shah Alam. Responsibilities: Build and maintain dashboards that track business KPIs; Write SQL queries to extract insights for stakeholders; Clean, transform and validate data from multiple sources; Automate recurring reports to reduce manual work. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Python, Snowflake, Excel. Experience with SQL, Power BI, Google Sheets, Data Visualization is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Python, Snowflake, Excel, SQL, Power BI, Google Sheets, Data Visualization"
+ },
+ {
+   "title": "IT Support Engineer (L1/L2)",
+   "company": "Kinabalu Cloud",
+   "source": "JobStreet",
+   "location": "Ipoh, Perak, MY",
+   "salary": "MYR 3,000 - 3,800",
+   "description": "Kinabalu Cloud is hiring a IT Support Engineer (L1/L2) to join our team in Ipoh. Responsibilities: Log and track incidents using the ticketing system; Monitor network connectivity and escalate outages; Install, configure and maintain desktops, laptops and peripherals; Manage user accounts, access and email on the company platform. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Active Directory, Printer Support, Troubleshooting. Experience with Microsoft 365 is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Active Directory, Printer Support, Troubleshooting, Microsoft 365"
+ },
+ {
+   "title": "Backend Software Engineer",
+   "company": "Nexora Digital",
+   "source": "LinkedIn",
+   "location": "Cyberjaya, Selangor, MY",
+   "salary": "MYR 5,000 - 7,000",
+   "description": "Nexora Digital is hiring a Backend Software Engineer to join our team in Cyberjaya. Responsibilities: Collaborate with designers and product managers on new features; Write clean, tested and documented code; Participate in code reviews and agile sprint ceremonies; Troubleshoot and fix production issues. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Docker, FastAPI, Git. Experience with PostgreSQL, MongoDB, React is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Docker, FastAPI, Git, PostgreSQL, MongoDB, React"
+ },
+ {
+   "title": "Junior Data Analyst",
+   "company": "Petronova Solutions",
+   "source": "JobStreet",
+   "location": "Shah Alam, Selangor, MY",
+   "salary": "",
+   "description": "Petronova Solutions is hiring a Junior Data Analyst to join our team in Shah Alam. Responsibilities: Clean, transform and validate data from multiple sources; Build and maintain dashboards that track business KPIs; Present findings and recommendations to management; Write SQL queries to extract insights for stakeholders. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 0-1 years (fresh graduates welcome) of relevant experience. Strong hands-on skills in Google Analytics, SQL, Data Visualization. Experience with Excel, Google Sheets is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Google Analytics, SQL, Data Visualization, Excel, Google Sheets"
+ },
+ {
+   "title": "Backend Software Engineer",
+   "company": "Bintang Manufacturing",
+   "source": "JobStreet",
+   "location": "Shah Alam, Selangor, MY",
+   "salary": "",
+   "description": "Bintang Manufacturing is hiring a Backend Software Engineer to join our team in Shah Alam. Responsibilities: Write clean, tested and documented code; Collaborate with designers and product managers on new features; Develop RESTful APIs and integrate third-party services; Design, build and maintain scalable web applications. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in React, AWS, Git. Experience with JavaScript is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "React, AWS, Git, JavaScript"
+ },
+ {
+   "title": "IT Support Engineer",
+   "company": "Sunway Peak Tech",
+   "source": "JobStreet",
+   "location": "Puchong, Selangor, MY",
+   "salary": "MYR 2,500 - 3,200",
+   "description": "Sunway Peak Tech is hiring a IT Support Engineer to join our team in Puchong. Responsibilities: Maintain IT asset inventory and documentation; Install, configure and maintain desktops, laptops and peripherals; Provide first and second level support to end users; Manage user accounts, access and email on the company platform. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Hardware Maintenance, Troubleshooting, Networking. Experience with Windows Server, TCP/IP is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Hardware Maintenance, Troubleshooting, Networking, Windows Server, TCP/IP"
+ },
+ {
+   "title": "IT Support Officer",
+   "company": "Petronova Solutions",
+   "source": "JobStreet",
+   "location": "Remote, MY",
+   "salary": "MYR 3,000 - 3,800",
+   "description": "Petronova Solutions is hiring a IT Support Officer to join our team in Remote. Responsibilities: Provide first and second level support to end users; Install, configure and maintain desktops, laptops and peripherals; Monitor network connectivity and escalate outages; Maintain IT asset inventory and documentation. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Hardware Maintenance, Windows Server, TCP/IP. Experience with Remote Support, Troubleshooting, Antivirus Management is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Hardware Maintenance, Windows Server, TCP/IP, Remote Support, Troubleshooting, Antivirus Management"
+ },
+ {
+   "title": "IT Support Executive",
+   "company": "Straits Commerce",
+   "source": "LinkedIn",
+   "location": "Kuala Lumpur, MY",
+   "salary": "MYR 3,500 - 4,500",
+   "description": "Straits Commerce is hiring a IT Support Executive to join our team in Kuala Lumpur. Responsibilities: Manage user accounts, access and email on the company platform; Maintain IT asset inventory and documentation; Install, configure and maintain desktops, laptops and peripherals; Monitor network connectivity and escalate outages. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Linux, Antivirus Management, Microsoft 365. Experience with Troubleshooting is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Linux, Antivirus Management, Microsoft 365, Troubleshooting"
+ },
+ {
+   "title": "IT Support Engineer (L1/L2)",
+   "company": "Kopitiam Labs",
+   "source": "JobStreet",
+   "location": "Petaling Jaya, Selangor, MY",
+   "salary": "",
+   "description": "Kopitiam Labs is hiring a IT Support Engineer (L1/L2) to join our team in Petaling Jaya. Responsibilities: Maintain IT asset inventory and documentation; Provide first and second level support to end users; Monitor network connectivity and escalate outages; Log and track incidents using the ticketing system. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Windows Server, Ticketing Systems, Antivirus Management. Experience with Troubleshooting is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Windows Server, Ticketing Systems, Antivirus Management, Troubleshooting"
+ },
+ {
+   "title": "Data Analyst - Operations",
+   "company": "BlueRiver Analytics",
+   "source": "LinkedIn",
+   "location": "Kuala Lumpur, MY",
+   "salary": "MYR 3,500 - 5,000",
+   "description": "BlueRiver Analytics is hiring a Data Analyst - Operations to join our team in Kuala Lumpur. Responsibilities: Automate recurring reports to reduce manual work; Present findings and recommendations to management; Clean, transform and validate data from multiple sources; Build and maintain dashboards that track business KPIs. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Google Analytics, Excel, Looker Studio. Experience with SQL, Python is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Google Analytics, Excel, Looker Studio, SQL, Python"
+ },
+ {
+   "title": "Software Engineer",
+   "company": "Nexora Digital",
+   "source": "LinkedIn",
+   "location": "Johor Bahru, Johor, MY",
+   "salary": "MYR 6,500 - 9,000",
+   "description": "Nexora Digital is hiring a Software Engineer to join our team in Johor Bahru. Responsibilities: Write clean, tested and documented code; Participate in code reviews and agile sprint ceremonies; Develop RESTful APIs and integrate third-party services; Troubleshoot and fix production issues. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Git, SQL, CI/CD. Experience with FastAPI, AWS is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Git, SQL, CI/CD, FastAPI, AWS"
+ },
+ {
+   "title": "Software Engineer",
+   "company": "Bintang Manufacturing",
+   "source": "LinkedIn",
+   "location": "Ipoh, Perak, MY",
+   "salary": "MYR 5,000 - 7,000",
+   "description": "Bintang Manufacturing is hiring a Software Engineer to join our team in Ipoh. Responsibilities: Participate in code reviews and agile sprint ceremonies; Develop RESTful APIs and integrate third-party services; Collaborate with designers and product managers on new features; Troubleshoot and fix production issues. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Git, Kubernetes, Tailwind CSS. Experience with Node.js is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Git, Kubernetes, Tailwind CSS, Node.js"
+ },
+ {
+   "title": "Junior IT Support Executive",
+   "company": "Rimba Software",
+   "source": "LinkedIn",
+   "location": "Kuala Lumpur, MY",
+   "salary": "MYR 2,500 - 3,200",
+   "description": "Rimba Software is hiring a Junior IT Support Executive to join our team in Kuala Lumpur. Responsibilities: Monitor network connectivity and escalate outages; Manage user accounts, access and email on the company platform; Maintain IT asset inventory and documentation; Log and track incidents using the ticketing system. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 0-1 years (fresh graduates welcome) of relevant experience. Strong hands-on skills in Troubleshooting, Linux, Hardware Maintenance. Experience with Office 365 Admin, TCP/IP is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Troubleshooting, Linux, Hardware Maintenance, Office 365 Admin, TCP/IP"
+ },
+ {
+   "title": "Junior Software Engineer",
+   "company": "Gading Media",
+   "source": "LinkedIn",
+   "location": "Bangsar South, Kuala Lumpur, MY",
+   "salary": "MYR 4,000 - 5,500",
+   "description": "Gading Media is hiring a Junior Software Engineer to join our team in Bangsar South. Responsibilities: Write clean, tested and documented code; Collaborate with designers and product managers on new features; Develop RESTful APIs and integrate third-party services; Participate in code reviews and agile sprint ceremonies. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 0-1 years (fresh graduates welcome) of relevant experience. Strong hands-on skills in Spring Boot, Git, MySQL. Experience with Kubernetes is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Spring Boot, Git, MySQL, Kubernetes"
+ },
+ {
+   "title": "Data Analyst - Finance",
+   "company": "PixelPadi Studio",
+   "source": "LinkedIn",
+   "location": "Kuala Lumpur, MY",
+   "salary": "",
+   "description": "PixelPadi Studio is hiring a Data Analyst - Finance to join our team in Kuala Lumpur. Responsibilities: Build and maintain dashboards that track business KPIs; Write SQL queries to extract insights for stakeholders; Automate recurring reports to reduce manual work; Work with product and marketing teams to define metrics. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in A/B Testing, Excel, R. Experience with SQL, Tableau is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "A/B Testing, Excel, R, SQL, Tableau"
+ },
+ {
+   "title": "Full Stack Software Engineer",
+   "company": "Tropika Systems",
+   "source": "LinkedIn",
+   "location": "Johor Bahru, Johor, MY",
+   "salary": "MYR 6,500 - 9,000",
+   "description": "Tropika Systems is hiring a Full Stack Software Engineer to join our team in Johor Bahru. Responsibilities: Collaborate with designers and product managers on new features; Participate in code reviews and agile sprint ceremonies; Develop RESTful APIs and integrate third-party services; Write clean, tested and documented code. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in React, Git, REST API. Experience with Spring Boot, MongoDB, PostgreSQL is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "React, Git, REST API, Spring Boot, MongoDB, PostgreSQL"
+ },
+ {
+   "title": "Software Engineer (Python)",
+   "company": "Rimba Software",
+   "source": "LinkedIn",
+   "location": "Cyberjaya, Selangor, MY",
+   "salary": "MYR 4,000 - 5,500",
+   "description": "Rimba Software is hiring a Software Engineer (Python) to join our team in Cyberjaya. Responsibilities: Design, build and maintain scalable web applications; Write clean, tested and documented code; Troubleshoot and fix production issues; Collaborate with designers and product managers on new features. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in TypeScript, Git, JavaScript. Experience with Node.js is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "TypeScript, Git, JavaScript, Node.js"
+ },
+ {
+   "title": "Backend Software Engineer",
+   "company": "Nexora Digital",
+   "source": "JobStreet",
+   "location": "Petaling Jaya, Selangor, MY",
+   "salary": "",
+   "description": "Nexora Digital is hiring a Backend Software Engineer to join our team in Petaling Jaya. Responsibilities: Write clean, tested and documented code; Develop RESTful APIs and integrate third-party services; Collaborate with designers and product managers on new features; Design, build and maintain scalable web applications. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Git, MySQL, TypeScript. Experience with Kubernetes, Java is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Git, MySQL, TypeScript, Kubernetes, Java"
+ },
+ {
+   "title": "IT Support Technician",
+   "company": "Tropika Systems",
+   "source": "JobStreet",
+   "location": "Bangsar South, Kuala Lumpur, MY",
+   "salary": "MYR 3,000 - 3,800",
+   "description": "Tropika Systems is hiring a IT Support Technician to join our team in Bangsar South. Responsibilities: Maintain IT asset inventory and documentation; Log and track incidents using the ticketing system; Manage user accounts, access and email on the company platform; Monitor network connectivity and escalate outages. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Networking, Antivirus Management, Troubleshooting. Experience with Ticketing Systems is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Networking, Antivirus Management, Troubleshooting, Ticketing Systems"
+ },
+ {
+   "title": "Data Analyst",
+   "company": "MyraLogic",
+   "source": "LinkedIn",
+   "location": "Johor Bahru, Johor, MY",
+   "salary": "MYR 3,000 - 4,200",
+   "description": "MyraLogic is hiring a Data Analyst to join our team in Johor Bahru. Responsibilities: Build and maintain dashboards that track business KPIs; Present findings and recommendations to management; Write SQL queries to extract insights for stakeholders; Clean, transform and validate data from multiple sources. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Tableau, SQL, ETL. Experience with Excel, Statistics is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Tableau, SQL, ETL, Excel, Statistics"
+ },
+ {
+   "title": "IT Support Engineer",
+   "company": "PixelPadi Studio",
+   "source": "LinkedIn",
+   "location": "Bayan Lepas, Penang, MY",
+   "salary": "MYR 3,000 - 3,800",
+   "description": "PixelPadi Studio is hiring a IT Support Engineer to join our team in Bayan Lepas. Responsibilities: Install, configure and maintain desktops, laptops and peripherals; Log and track incidents using the ticketing system; Maintain IT asset inventory and documentation; Monitor network connectivity and escalate outages. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Azure AD, Troubleshooting, Linux. Experience with Antivirus Management, Hardware Maintenance is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Azure AD, Troubleshooting, Linux, Antivirus Management, Hardware Maintenance"
+ },
+ {
+   "title": "Data Analyst - Marketing",
+   "company": "OceanGrid Networks",
+   "source": "LinkedIn",
+   "location": "Johor Bahru, Johor, MY",
+   "salary": "MYR 3,500 - 5,000",
+   "description": "OceanGrid Networks is hiring a Data Analyst - Marketing to join our team in Johor Bahru. Responsibilities: Write SQL queries to extract insights for stakeholders; Work with product and marketing teams to define metrics; Clean, transform and validate data from multiple sources; Build and maintain dashboards that track business KPIs. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Google Analytics, Data Visualization, SQL. Experience with BigQuery, Pandas, Excel, Python is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Google Analytics, Data Visualization, SQL, BigQuery, Pandas, Excel, Python"
+ },
+ {
+   "title": "Junior Data Analyst",
+   "company": "Jelutong Systems",
+   "source": "JobStreet",
+   "location": "Puchong, Selangor, MY",
+   "salary": "MYR 3,000 - 4,200",
+   "description": "Jelutong Systems is hiring a Junior Data Analyst to join our team in Puchong. Responsibilities: Build and maintain dashboards that track business KPIs; Automate recurring reports to reduce manual work; Work with product and marketing teams to define metrics; Clean, transform and validate data from multiple sources. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 0-1 years (fresh graduates welcome) of relevant experience. Strong hands-on skills in Google Sheets, Power BI, SQL. Experience with BigQuery, Excel is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Google Sheets, Power BI, SQL, BigQuery, Excel"
+ },
+ {
+   "title": "Frontend Software Engineer",
+   "company": "Temasek Bridge Solutions",
+   "source": "JobStreet",
+   "location": "Cyberjaya, Selangor, MY",
+   "salary": "MYR 8,000 - 12,000",
+   "description": "Temasek Bridge Solutions is hiring a Frontend Software Engineer to join our team in Cyberjaya. Responsibilities: Collaborate with designers and product managers on new features; Write clean, tested and documented code; Develop RESTful APIs and integrate third-party services; Troubleshoot and fix production issues. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in CI/CD, JavaScript, FastAPI. Experience with Git, TypeScript is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "CI/CD, JavaScript, FastAPI, Git, TypeScript"
+ },
+ {
+   "title": "Software Engineer (Python)",
+   "company": "Straits Commerce",
+   "source": "JobStreet",
+   "location": "Remote, MY",
+   "salary": "",
+   "description": "Straits Commerce is hiring a Software Engineer (Python) to join our team in Remote. Responsibilities: Develop RESTful APIs and integrate third-party services; Troubleshoot and fix production issues; Participate in code reviews and agile sprint ceremonies; Write clean, tested and documented code. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Git, FastAPI, PostgreSQL. Experience with Spring Boot, AWS is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Git, FastAPI, PostgreSQL, Spring Boot, AWS"
+ },
+ {
+   "title": "Data Analyst (Fresh Graduate)",
+   "company": "Anggun E-Commerce",
+   "source": "LinkedIn",
+   "location": "Kuala Lumpur, MY",
+   "salary": "",
+   "description": "Anggun E-Commerce is hiring a Data Analyst (Fresh Graduate) to join our team in Kuala Lumpur. Responsibilities: Work with product and marketing teams to define metrics; Present findings and recommendations to management; Build and maintain dashboards that track business KPIs; Clean, transform and validate data from multiple sources. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 0-1 years (fresh graduates welcome) of relevant experience. Strong hands-on skills in SQL, Excel, Statistics. Experience with Google Sheets, Power BI is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "SQL, Excel, Statistics, Google Sheets, Power BI"
+ },
+ {
+   "title": "IT Support Engineer",
+   "company": "Nexora Digital",
+   "source": "JobStreet",
+   "location": "Johor Bahru, Johor, MY",
+   "salary": "MYR 3,500 - 4,500",
+   "description": "Nexora Digital is hiring a IT Support Engineer to join our team in Johor Bahru. Responsibilities: Log and track incidents using the ticketing system; Provide first and second level support to end users; Maintain IT asset inventory and documentation; Install, configure and maintain desktops, laptops and peripherals. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in ITIL, Ticketing Systems, Troubleshooting. Experience with VPN is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "ITIL, Ticketing Systems, Troubleshooting, VPN"
+ },
+ {
+   "title": "Data Analyst - Marketing",
+   "company": "Selat Data Labs",
+   "source": "JobStreet",
+   "location": "Kuala Lumpur, MY",
+   "salary": "MYR 4,500 - 6,500",
+   "description": "Selat Data Labs is hiring a Data Analyst - Marketing to join our team in Kuala Lumpur. Responsibilities: Automate recurring reports to reduce manual work; Work with product and marketing teams to define metrics; Write SQL queries to extract insights for stakeholders; Present findings and recommendations to management. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Snowflake, SQL, Statistics. Experience with Excel, ETL is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Snowflake, SQL, Statistics, Excel, ETL"
+ },
+ {
+   "title": "Junior Software Engineer",
+   "company": "Orchid Fintech",
+   "source": "LinkedIn",
+   "location": "Kuala Lumpur, MY",
+   "salary": "MYR 4,000 - 5,500",
+   "description": "Orchid Fintech is hiring a Junior Software Engineer to join our team in Kuala Lumpur. Responsibilities: Design, build and maintain scalable web applications; Develop RESTful APIs and integrate third-party services; Participate in code reviews and agile sprint ceremonies; Write clean, tested and documented code. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 0-1 years (fresh graduates welcome) of relevant experience. Strong hands-on skills in FastAPI, TypeScript, Git. Experience with REST API, MongoDB is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "FastAPI, TypeScript, Git, REST API, MongoDB"
+ },
+ {
+   "title": "Backend Software Engineer",
+   "company": "Bayan Logistics",
+   "source": "JobStreet",
+   "location": "Ipoh, Perak, MY",
+   "salary": "MYR 6,500 - 9,000",
+   "description": "Bayan Logistics is hiring a Backend Software Engineer to join our team in Ipoh. Responsibilities: Design, build and maintain scalable web applications; Develop RESTful APIs and integrate third-party services; Troubleshoot and fix production issues; Collaborate with designers and product managers on new features. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Git, MongoDB, MySQL. Experience with CI/CD, SQL, JavaScript is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Git, MongoDB, MySQL, CI/CD, SQL, JavaScript"
+ },
+ {
+   "title": "IT Support Executive",
+   "company": "Bayan Logistics",
+   "source": "LinkedIn",
+   "location": "Bangsar South, Kuala Lumpur, MY",
+   "salary": "MYR 3,000 - 3,800",
+   "description": "Bayan Logistics is hiring a IT Support Executive to join our team in Bangsar South. Responsibilities: Log and track incidents using the ticketing system; Manage user accounts, access and email on the company platform; Monitor network connectivity and escalate outages; Install, configure and maintain desktops, laptops and peripherals. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Microsoft 365, Active Directory, ITIL. Experience with Troubleshooting, Windows Server, Office 365 Admin is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Microsoft 365, Active Directory, ITIL, Troubleshooting, Windows Server, Office 365 Admin"
+ },
+ {
+   "title": "Senior Software Engineer",
+   "company": "Bintang Manufacturing",
+   "source": "LinkedIn",
+   "location": "Johor Bahru, Johor, MY",
+   "salary": "MYR 10,000 - 14,000",
+   "description": "Bintang Manufacturing is hiring a Senior Software Engineer to join our team in Johor Bahru. Responsibilities: Participate in code reviews and agile sprint ceremonies; Troubleshoot and fix production issues; Design, build and maintain scalable web applications; Write clean, tested and documented code. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 5+ years of relevant experience. Strong hands-on skills in Spring Boot, TypeScript, Git, Java. Experience with FastAPI, Kubernetes is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Spring Boot, TypeScript, Git, Java, FastAPI, Kubernetes"
+ },
+ {
+   "title": "Full Stack Software Engineer",
+   "company": "Straits Commerce",
+   "source": "LinkedIn",
+   "location": "Bayan Lepas, Penang, MY",
+   "salary": "MYR 6,500 - 9,000",
+   "description": "Straits Commerce is hiring a Full Stack Software Engineer to join our team in Bayan Lepas. Responsibilities: Design, build and maintain scalable web applications; Collaborate with designers and product managers on new features; Participate in code reviews and agile sprint ceremonies; Write clean, tested and documented code. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in SQL, REST API, Git. Experience with MySQL is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "SQL, REST API, Git, MySQL"
+ },
+ {
+   "title": "Software Engineer (Python)",
+   "company": "Nexora Digital",
+   "source": "JobStreet",
+   "location": "Ipoh, Perak, MY",
+   "salary": "",
+   "description": "Nexora Digital is hiring a Software Engineer (Python) to join our team in Ipoh. Responsibilities: Troubleshoot and fix production issues; Develop RESTful APIs and integrate third-party services; Write clean, tested and documented code; Collaborate with designers and product managers on new features. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in React, PostgreSQL, Spring Boot. Experience with Git, FastAPI, REST API is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "React, PostgreSQL, Spring Boot, Git, FastAPI, REST API"
+ },
+ {
+   "title": "IT Support Technician",
+   "company": "BlueRiver Analytics",
+   "source": "LinkedIn",
+   "location": "Cyberjaya, Selangor, MY",
+   "salary": "",
+   "description": "BlueRiver Analytics is hiring a IT Support Technician to join our team in Cyberjaya. Responsibilities: Manage user accounts, access and email on the company platform; Monitor network connectivity and escalate outages; Maintain IT asset inventory and documentation; Install, configure and maintain desktops, laptops and peripherals. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in VPN, Active Directory, Troubleshooting. Experience with Antivirus Management, ITIL, Networking is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "VPN, Active Directory, Troubleshooting, Antivirus Management, ITIL, Networking"
+ },
+ {
+   "title": "Frontend Software Engineer",
+   "company": "Petronova Solutions",
+   "source": "JobStreet",
+   "location": "George Town, Penang, MY",
+   "salary": "MYR 4,000 - 5,500",
+   "description": "Petronova Solutions is hiring a Frontend Software Engineer to join our team in George Town. Responsibilities: Troubleshoot and fix production issues; Develop RESTful APIs and integrate third-party services; Write clean, tested and documented code; Design, build and maintain scalable web applications. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Kubernetes, React, TypeScript. Experience with Tailwind CSS, Git, PostgreSQL is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Kubernetes, React, TypeScript, Tailwind CSS, Git, PostgreSQL"
+ },
+ {
+   "title": "IT Support Technician",
+   "company": "OceanGrid Networks",
+   "source": "JobStreet",
+   "location": "Ipoh, Perak, MY",
+   "salary": "MYR 2,500 - 3,200",
+   "description": "OceanGrid Networks is hiring a IT Support Technician to join our team in Ipoh. Responsibilities: Install, configure and maintain desktops, laptops and peripherals; Manage user accounts, access and email on the company platform; Provide first and second level support to end users; Log and track incidents using the ticketing system. Requirements: Bachelor's degree in Computer Science, Information Technology or a related field. 2-3 years of relevant experience. Strong hands-on skills in Networking, Troubleshooting, Help Desk. Experience with Hardware Maintenance is an advantage. Good communication skills in English and Bahasa Malaysia. Able to work independently and in a team.",
+   "required_skills": "Networking, Troubleshooting, Help Desk, Hardware Maintenance"
+ }
+]

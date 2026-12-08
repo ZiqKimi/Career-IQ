@@ -1,81 +1,81 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --font-size: 15px;
-  --background: #0F172A;
-  --foreground: #F1F5F9;
-  --card: #1E293B;
-  --card-foreground: #F1F5F9;
-  --popover: #1E293B;
-  --popover-foreground: #F1F5F9;
-  --primary: #3B82F6;
-  --primary-foreground: #ffffff;
-  --secondary: #0F172A;
-  --secondary-foreground: #94A3B8;
-  --muted: #1E293B;
+  --font-size: 16px;
+  --background: #F4F8FC;
+  --foreground: #172B4D;
+  --card: #FFFFFF;
+  --card-foreground: #172B4D;
+  --popover: #FFFFFF;
+  --popover-foreground: #172B4D;
+  --primary: #087F72;
+  --primary-foreground: #FFFFFF;
+  --secondary: #E8F3F3;
+  --secondary-foreground: #24445B;
+  --muted: #EDF2F7;
   --muted-foreground: #64748B;
-  --accent: #10B981;
-  --accent-foreground: #ffffff;
+  --accent: #C9472C;
+  --accent-foreground: #FFFFFF;
   --destructive: #EF4444;
   --destructive-foreground: #ffffff;
-  --border: rgba(255, 255, 255, 0.08);
+  --border: #DCE5EE;
   --input: transparent;
-  --input-background: #1E293B;
-  --switch-background: #334155;
+  --input-background: #FFFFFF;
+  --switch-background: #B8C6D4;
   --font-weight-medium: 500;
   --font-weight-normal: 400;
-  --ring: #3B82F6;
-  --chart-1: #3B82F6;
-  --chart-2: #10B981;
-  --chart-3: #F59E0B;
-  --chart-4: #6366F1;
-  --chart-5: #EF4444;
+  --ring: #087F72;
+  --chart-1: #087F72;
+  --chart-2: #F4775B;
+  --chart-3: #F4B942;
+  --chart-4: #5187D5;
+  --chart-5: #DF5B63;
   --radius: 0.5rem;
-  --sidebar: #F8FAFC;
-  --sidebar-foreground: #0F172A;
-  --sidebar-primary: #1E3A8A;
-  --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #EFF6FF;
-  --sidebar-accent-foreground: #0F172A;
-  --sidebar-border: rgba(15, 23, 42, 0.08);
-  --sidebar-ring: #1E3A8A;
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #172B4D;
+  --sidebar-primary: #087F72;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #E8F3F3;
+  --sidebar-accent-foreground: #24445B;
+  --sidebar-border: #DCE5EE;
+  --sidebar-ring: #087F72;
 }
 
 .dark {
-  --background: #0F172A;
-  --foreground: #F8FAFC;
-  --card: #1E293B;
-  --card-foreground: #F8FAFC;
-  --popover: #1E293B;
-  --popover-foreground: #F8FAFC;
-  --primary: #3B82F6;
-  --primary-foreground: #ffffff;
-  --secondary: #1E293B;
-  --secondary-foreground: #F8FAFC;
-  --muted: #1E293B;
-  --muted-foreground: #94A3B8;
-  --accent: #10B981;
-  --accent-foreground: #ffffff;
+  --background: #F4F8FC;
+  --foreground: #172B4D;
+  --card: #FFFFFF;
+  --card-foreground: #172B4D;
+  --popover: #FFFFFF;
+  --popover-foreground: #172B4D;
+  --primary: #087F72;
+  --primary-foreground: #FFFFFF;
+  --secondary: #E8F3F3;
+  --secondary-foreground: #24445B;
+  --muted: #EDF2F7;
+  --muted-foreground: #64748B;
+  --accent: #C9472C;
+  --accent-foreground: #FFFFFF;
   --destructive: #EF4444;
   --destructive-foreground: #ffffff;
-  --border: rgba(255, 255, 255, 0.08);
-  --input: rgba(255, 255, 255, 0.08);
-  --ring: #3B82F6;
+  --border: #DCE5EE;
+  --input: #DCE5EE;
+  --ring: #087F72;
   --font-weight-medium: 500;
   --font-weight-normal: 400;
-  --chart-1: #3B82F6;
-  --chart-2: #10B981;
-  --chart-3: #F59E0B;
-  --chart-4: #8B5CF6;
-  --chart-5: #EF4444;
-  --sidebar: #0F172A;
-  --sidebar-foreground: #F8FAFC;
-  --sidebar-primary: #10B981;
-  --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #1E293B;
-  --sidebar-accent-foreground: #F8FAFC;
-  --sidebar-border: rgba(255, 255, 255, 0.08);
-  --sidebar-ring: #10B981;
+  --chart-1: #087F72;
+  --chart-2: #F4775B;
+  --chart-3: #F4B942;
+  --chart-4: #5187D5;
+  --chart-5: #DF5B63;
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #172B4D;
+  --sidebar-primary: #087F72;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #E8F3F3;
+  --sidebar-accent-foreground: #24445B;
+  --sidebar-border: #DCE5EE;
+  --sidebar-ring: #087F72;
 }
 
 @theme inline {
@@ -185,11 +185,11 @@
   }
 
   ::-webkit-scrollbar-thumb {
-    background: rgba(255, 255, 255, 0.12);
+    background: rgba(23, 43, 77, 0.18);
     border-radius: 2px;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: rgba(255, 255, 255, 0.22);
+    background: rgba(23, 43, 77, 0.3);
   }
 }

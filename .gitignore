@@ -47,3 +47,14 @@ Thumbs.db
 .tsbuildinfo
 .npm
 .yarn
+
+# Python environments and generated files
+.venv/
+/backend/env/
+/backend/temp/
+/backend/careeriq.sqlite3*
+/myenv/
+/scratch/
+/venv/
+__pycache__/
+*.py[cod]

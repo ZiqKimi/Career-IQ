@@ -1,0 +1,6 @@
+John Doe
+johndoe@example.com
+(555) 123-4567
+
+Skills:
+Python, React, JavaScript, SQL
